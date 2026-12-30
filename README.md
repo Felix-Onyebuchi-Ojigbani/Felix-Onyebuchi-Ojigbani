@@ -31,6 +31,14 @@ A PHP-based marketplace hosted on Red Hat Enterprise Linux, featuring product li
 
 [View FOOS Global Marketplace](https://github.com/Felix-Onyebuchi-Ojigbani/foos-global-marketplace)
 
+## Certifications
+
+### Google Technical Support Fundamentals
+- **Provider:** Google
+- **Platform:** Coursera
+- **Completed:** 6 September 2025
+- **Format:** Online course
+
 ## Professional Development
 
 Continuously developing skills in Linux administration, infrastructure management, server security, networking and automation.
