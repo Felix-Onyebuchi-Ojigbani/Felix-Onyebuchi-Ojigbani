@@ -38,6 +38,7 @@ A PHP-based marketplace hosted on Red Hat Enterprise Linux, featuring product li
 - **Platform:** Coursera
 - **Completed:** 6 September 2025
 - **Format:** Online course
+- **Certificate:** [View Google Technical Support Fundamentals Certificate](https://github.com/Felix-Onyebuchi-Ojigbani/felixojigbani/blob/main/certificates/google-technical-support-fundamentals.pdf)
 
 ## Professional Development
 
